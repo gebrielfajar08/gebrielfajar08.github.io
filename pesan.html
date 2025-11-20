@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pesan — Donut</title>
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="beranda.css">
+</head>
+<body>
+    <header class="nav">
+        <div class="container">
+            <div class="brand">Donut</div>
+            <nav class="menu" aria-label="Main menu">
+                <a href="beranda.html">Beranda</a>
+                <a href="tentang.html">Tentang</a>
+                <a href="menu.html">Menu</a>
+                <a href="pesan.html" class="active">Pesan</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="pesan">
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="copy">
+                    <h1 class="headline">Pesan <span class="accent">Sekarang</span></h1>
+                    <p class="lead">"Pesan online, kami antar hangat sampai depan rumahmu."</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="info">
+            <div class="container">
+                <form>
+                    <div class="card">
+                        <label>Nama Lengkap</label>
+                        <input type="text" placeholder="Masukkan nama kamu" class="input-field" required>
+                    </div>
+
+                    <div class="card">
+                        <label>Nomor Telepon</label>
+                        <input type="text" placeholder="Masukkan nomor yang aktif" class="input-field" required>
+                    </div>
+
+                    <div class="card">
+                        <label>Alamat Pengiriman</label>
+                        <textarea placeholder="Masukkan alamat lengkap" class="input-field" required></textarea>
+                    </div>
+
+                    <div class="card">
+                        <label>Pilih Donut</label>
+                        <select class="input-field" required>
+                            <option disabled selected>Pilih menu</option>
+                            <option>Donut Coklat</option>
+                            <option>Donut Keju</option>
+                            <option>Donut Stroberi</option>
+                            <option>Donut Oreo</option>
+                        </select>
+                    </div>
+
+                    <div class="card">
+                        <label>Jumlah</label>
+                        <input type="number" min="1" value="1" class="input-field" required>
+                    </div>
+
+                    <button type="submit" class="btn">Kirim Pesanan</button>
+                </form>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

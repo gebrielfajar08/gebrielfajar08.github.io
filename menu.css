@@ -1,0 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&family=Playfair+Display:wght@500;700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #4e2a1f, #2b1b16);
+    color: #f5e8c7;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #3b2219;
+    color: #f5e8c7;
+    align-items: center;
+}
+
+.navbar .logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #f5e8c7;
+    font-weight: 500;
+    padding: 8px 15px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+    background-color: #6e422c;
+}
+
+/* HEADER */
+.menu-header {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.menu-header h1 {
+    font-size: 52px;
+    font-family: 'Playfair Display', serif;
+    margin: 0 0 15px 0;
+}
+
+.menu-header p {
+    font-size: 18px;
+    color: #e8dbb8;
+}
+
+/* MENU CONTAINER */
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    padding: 40px 60px 80px;
+}
+
+/* CARD */
+.menu-card {
+    background: #3b2219;
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    border: 1px solid #6e422c;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 18px rgba(255, 194, 122, 0.2);
+}
+
+.menu-card img {
+    width: 160px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.menu-card h3 {
+    font-family: 'Playfair Display', serif;
+    margin: 10px 0;
+    font-size: 22px;
+}
+
+.menu-card p {
+    font-size: 14px;
+    color: #e8dbb8;
+}
+
+.menu-card .price {
+    margin-top: 12px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #ffcf81;
+}
+
+/* BUTTON */
+.menu-card button {
+    margin-top: 15px;
+    background: #ca873a;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 12px;
+    color: #fff;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-card button:hover {
+    background: #e29b4c;
+}
+
+/* Ukuran gambar di halaman menu */
+.menu-img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Desain input di halaman pesan */
+.input-field {
+    width: 100%;
+    padding: 12px 16px;
+    margin-top: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.05);
+    color: #efe6d8;
+    font-size: 16px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.input-field::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.input-field:focus {
+    border-color: var(--accent);
+    background: rgba(255, 255, 255, 0.1);
+}

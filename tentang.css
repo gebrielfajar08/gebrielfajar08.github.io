@@ -1,0 +1,131 @@
+/* ===== TENTANG KAMI — CSS ===== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Georgia", serif;
+}
+
+body {
+  background: linear-gradient(#3a1f14, #1a0f0a);
+  color: #f3d7a1;
+}
+
+/* === NAVBAR === */
+.nav{
+  background:linear-gradient(90deg,var(--brown-900),var(--brown-800));
+  padding:18px 0;
+  border-bottom:4px solid rgba(0,0,0,0.25);
+}
+.nav .container{display:flex;align-items:center;justify-content:space-between}
+.brand{font-family:'Playfair Display',serif;font-size:26px;color:var(--tan);letter-spacing:1px}
+.menu a{
+  color:var(--cream);
+  text-decoration:none;
+  margin-left:18px;
+  padding:8px 12px;
+  border-radius:12px;
+  font-weight:500;
+  transition:all .22s ease;
+}
+.menu a.active, .menu a:hover{
+  background:rgba(255,255,255,0.06);
+  transform:translateY(-2px);
+  box-shadow:0 6px 14px rgba(0,0,0,0.35);
+}
+
+
+/* === ABOUT SECTION === */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 60px;
+  padding: 80px 60px;
+}
+
+.text-box {
+  max-width: 600px;
+}
+
+.text-box h1 {
+  font-size: 60px;
+  font-weight: bold;
+  color: #f3d7a1;
+}
+
+.text-box h1 span {
+  color: #e6b06c;
+}
+
+.text-box p {
+  margin-top: 15px;
+  font-size: 20px;
+  line-height: 1.7;
+  color: #e8cda3;
+}
+
+/* === IMAGE === */
+.image-box img {
+  width: 400px;
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+
+/* === FEATURE CARDS === */
+.feature-section {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 40px;
+}
+
+.feature-card {
+  background: rgba(255, 255, 255, 0.05);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  padding: 25px;
+  width: 280px;
+  border-radius: 18px;
+  backdrop-filter: blur(4px);
+  text-align: center;
+  transition: 0.4s;
+}
+
+.feature-card:hover {
+  transform: translateY(-12px);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.feature-card h3 {
+  font-size: 22px;
+  color: #eec68c;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 16px;
+  color: #f3d7a1;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .image-box img {
+    width: 280px;
+  }
+  .text-box h1 {
+    font-size: 45px;
+  }
+  .feature-section {
+    flex-direction: column;
+    align-items: center;
+  }
+}
